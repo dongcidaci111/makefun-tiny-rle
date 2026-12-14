@@ -8,7 +8,7 @@
 <img src="https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/dongcidaci111/makefun-tiny-rle/rank.svg" alt="rank">
 <img src="https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/dongcidaci111/makefun-tiny-rle/reward.svg" alt="reward">
 
-A 157-byte Node.js run-length encoder for uppercase ASCII strings: one regex replace encodes every maximal run as count plus letter and drops the leading case count, reading the single file in `/input/` and writing `/output/<id>.out`. Entry for the make.fun bounty "Tiny RLE: Shortest Node 22 Run-Length Encoder Wins" (https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e). Verified locally against all three public examples, including 100 lines of 10,000 letters in about 0.3 seconds.
+A 157-byte Node.js run-length encoder for uppercase ASCII strings: one regex replace encodes every maximal run as count plus letter and drops the leading case count, reading the single file in `/input/` and writing `/output/<id>.out`. Entry for the make.fun bounty "Tiny RLE: Shortest Node 22 Run-Length Encoder Wins" (https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e). Verified locally against all three public examples (brief, runs, and 100 lines of 10,000 letters in about 0.3 seconds), plus single-letter, ten-run and alphabet edge cases.
 
 ## Run it
 
